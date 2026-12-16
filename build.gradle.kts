@@ -3,12 +3,12 @@ plugins {
     kotlin("plugin.spring") version "2.5.0"
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 val otelInstrumentationVersion = "2.34.0"
 val postgresVersion = "42.7.15"
-val flywayVersion = "13.13.0"
+val flywayVersion = "13.14.0"
 
 ktlint {
     version.set("1.6.0")
@@ -31,7 +31,7 @@ repositories {
 dependencyManagement {
     imports {
         mavenBom("io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom:$otelInstrumentationVersion")
-        mavenBom("com.fasterxml.jackson:jackson-bom:2.23.0") // Fixes CVE-2026-54513
+        mavenBom("com.fasterxml.jackson:jackson-bom:2.23.1") // Fixes CVE-2026-54513
         mavenBom("tools.jackson:jackson-bom:3.3.0") // Security fix
     }
 }
