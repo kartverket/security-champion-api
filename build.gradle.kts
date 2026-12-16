@@ -36,8 +36,8 @@ dependencyManagement {
     }
 }
 
-ext["tomcat.version"] = "11.0.24"
-ext["spring-framework.version"] = "7.0.8" // security fix
+ext["tomcat.version"] = "11.0.25"
+ext["spring-framework.version"] = "7.0.9" // security fix
 
 configurations.all {
     resolutionStrategy.eachDependency {
