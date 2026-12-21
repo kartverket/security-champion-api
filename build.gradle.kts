@@ -36,7 +36,7 @@ dependencyManagement {
     }
 }
 
-ext["tomcat.version"] = "11.0.25"
+ext["tomcat.version"] = "11.0.26"
 ext["spring-framework.version"] = "7.0.9" // security fix
 
 configurations.all {
