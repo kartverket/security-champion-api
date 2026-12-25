@@ -1,14 +1,14 @@
 plugins {
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.spring") version "2.5.0"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 val otelInstrumentationVersion = "2.34.0"
 val postgresVersion = "42.7.15"
-val flywayVersion = "13.14.0"
+val flywayVersion = "13.15.0"
 
 ktlint {
     version.set("1.6.0")
